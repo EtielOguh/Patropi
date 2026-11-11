@@ -28,13 +28,15 @@ O workflow `.github/workflows/deploy-pages.yml` publica automaticamente o site a
 3. Envie as alterações para a branch `main`.
 4. Acompanhe o workflow **Publicar site no GitHub Pages** na aba **Actions**.
 
-O endereço e o caminho base são obtidos automaticamente da configuração do GitHub Pages. Assim, o site funciona tanto em `usuario.github.io/Patropi/` quanto em um domínio personalizado configurado nas opções do repositório.
+O deploy de produção é gerado para a raiz do domínio personalizado
+`https://www.redepatropi.com.br`. O arquivo `public/CNAME` preserva essa
+configuração no artefato publicado e o build usa caminho base vazio.
 
-Para simular localmente o endereço padrão deste repositório:
+Para simular localmente o deploy de produção:
 
 ```bash
-NEXT_PUBLIC_BASE_PATH=/Patropi \
-NEXT_PUBLIC_SITE_URL=https://etieloguh.github.io/Patropi \
+NEXT_PUBLIC_BASE_PATH= \
+NEXT_PUBLIC_SITE_URL=https://www.redepatropi.com.br \
 npm run build
 ```
 

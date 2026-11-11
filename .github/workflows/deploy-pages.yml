@@ -40,7 +40,9 @@ jobs:
       - name: Gerar site estático
         run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # O domínio personalizado serve o artefato na raiz. O base_path do
+          # repositório (/Patropi) só é válido no endereço *.github.io.
+          NEXT_PUBLIC_BASE_PATH: ""
           NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
 
       - name: Enviar artefato do site
