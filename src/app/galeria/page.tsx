@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Galeria",
   description: "Galeria de fotografias reais do buffet, café da manhã colonial, churrasco, culinária japonesa e hotel Patropi.",
   alternates: { canonical: absoluteUrl("/galeria") },
-  openGraph: { title: "Galeria Patropi", description: "Restaurante, café da manhã colonial, churrasco, culinária japonesa e hotel em imagens reais.", url: absoluteUrl("/galeria"), images: [{ url: absoluteUrl("/images/restaurante/buffet-principal.webp"), width: 2200, height: 1467, alt: "Buffet do Patropi" }] },
+  openGraph: { title: "Galeria Patropi", description: "Restaurante, café da manhã colonial, churrasco, culinária japonesa e hotel em imagens reais.", url: absoluteUrl("/galeria"), images: [{ url: absoluteUrl("/images/restaurante/buffet-principal.webp"), width: 1536, height: 1024, alt: "Buffet do Patropi" }] },
   twitter: { card: "summary_large_image", title: "Galeria Patropi", description: "Restaurante, café da manhã colonial, churrasco, culinária japonesa e hotel em imagens reais.", images: [absoluteUrl("/images/restaurante/buffet-principal.webp")] },
 };
 

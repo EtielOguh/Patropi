@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Restaurante e Churrascaria",
   description: "Restaurante e churrascaria às margens da BR-101 em Casimiro de Abreu, com buffet, churrasco e sabores variados.",
   alternates: { canonical: absoluteUrl("/restaurante") },
-  openGraph: { title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", url: absoluteUrl("/restaurante"), images: [{ url: absoluteUrl("/images/restaurante/buffet-principal.webp"), width: 2200, height: 1467, alt: "Buffet do restaurante Patropi" }] },
+  openGraph: { title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", url: absoluteUrl("/restaurante"), images: [{ url: absoluteUrl("/images/restaurante/buffet-principal.webp"), width: 1536, height: 1024, alt: "Buffet do restaurante Patropi" }] },
   twitter: { card: "summary_large_image", title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", images: [absoluteUrl("/images/restaurante/buffet-principal.webp")] },
 };
 
