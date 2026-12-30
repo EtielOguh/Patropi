@@ -17,18 +17,18 @@ export const metadata: Metadata = {
   title: "Restaurante e Churrascaria",
   description: "Restaurante e churrascaria às margens da BR-101 em Casimiro de Abreu, com buffet, churrasco e sabores variados.",
   alternates: { canonical: absoluteUrl("/restaurante") },
-  openGraph: { title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", url: absoluteUrl("/restaurante"), images: [{ url: absoluteUrl("/images/restaurante/buffet-principal.webp?v=2734"), width: 1536, height: 1024, alt: "Buffet do restaurante Patropi" }] },
-  twitter: { card: "summary_large_image", title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", images: [absoluteUrl("/images/restaurante/buffet-principal.webp?v=2734")] },
+  openGraph: { title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", url: absoluteUrl("/restaurante"), images: [{ url: absoluteUrl("/images/restaurante/buffet-157a2734-sem-pessoas.webp"), width: 1536, height: 1024, alt: "Buffet do restaurante Patropi" }] },
+  twitter: { card: "summary_large_image", title: "Restaurante e Churrascaria Patropi", description: "Buffet, churrasco e sabores variados às margens da BR-101.", images: [absoluteUrl("/images/restaurante/buffet-157a2734-sem-pessoas.webp")] },
 };
 
 const heroSlides = [
-  { src: "/images/restaurante/buffet-principal.webp?v=2734", alt: "Buffet completo do restaurante Patropi" },
+  { src: "/images/restaurante/buffet-157a2734-sem-pessoas.webp", alt: "Buffet completo do restaurante Patropi" },
   { src: "/images/restaurante/cozinha-brasileira.webp", alt: "Seleção de saladas, frios e acompanhamentos do buffet Patropi", position: "center" },
   { src: "/images/restaurante/japonesa-principal.webp", alt: "Estação de culinária japonesa do Patropi", position: "center" },
 ] as const;
 
 export default function RestaurantePage() {
-  const schema = { "@context": "https://schema.org", "@type": "Restaurant", name: "Churrascaria Patropi", url: `${business.siteUrl}/restaurante`, image: [`${business.siteUrl}/images/restaurante/buffet-principal.webp?v=2734`, `${business.siteUrl}/images/restaurante/churrasco-principal.webp`], telephone: business.restaurant.phone.href, servesCuisine: ["Brasileira", "Churrasco", "Japonesa"], address: { "@type": "PostalAddress", streetAddress: business.location.street, addressLocality: business.location.city, addressRegion: business.location.state, postalCode: business.location.postalCode, addressCountry: "BR" }, sameAs: [business.instagram.url, business.reviews.tripadvisorRestaurantUrl] };
+  const schema = { "@context": "https://schema.org", "@type": "Restaurant", name: "Churrascaria Patropi", url: `${business.siteUrl}/restaurante`, image: [`${business.siteUrl}/images/restaurante/buffet-157a2734-sem-pessoas.webp`, `${business.siteUrl}/images/restaurante/churrasco-principal.webp`], telephone: business.restaurant.phone.href, servesCuisine: ["Brasileira", "Churrasco", "Japonesa"], address: { "@type": "PostalAddress", streetAddress: business.location.street, addressLocality: business.location.city, addressRegion: business.location.state, postalCode: business.location.postalCode, addressCountry: "BR" }, sameAs: [business.instagram.url, business.reviews.tripadvisorRestaurantUrl] };
 
   return (
     <>
