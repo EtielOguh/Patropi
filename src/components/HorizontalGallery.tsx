@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 import { assetPath } from "@/config/business";
 
 const photos = [
-  { label: "Buffet", src: "/images/restaurante/buffet-principal.webp", alt: "Buffet completo do restaurante Patropi" },
+  { label: "Buffet", src: "/images/restaurante/buffet-principal.webp?v=2734", alt: "Buffet completo do restaurante Patropi" },
   { label: "Churrasco", src: "/images/restaurante/churrasco-principal.webp", alt: "Carne assada na churrasqueira do Patropi" },
   { label: "Pratos", src: "/images/restaurante/cozinha-brasileira.webp", alt: "Pratos da cozinha brasileira no buffet do Patropi" },
   { label: "Hospitalidade", src: "/images/restaurante/familia-a-mesa.webp", alt: "Família durante uma refeição no restaurante Patropi" },

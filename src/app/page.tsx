@@ -13,7 +13,7 @@ import { business } from "@/config/business";
 
 const heroSlides = [
   { src: "/images/fachada-patropi.webp", alt: "Fachada iluminada do Hotel e Churrascaria Patropi", position: "center" },
-  { src: "/images/restaurante/buffet-principal.webp", alt: "Buffet completo do restaurante Patropi", position: "center" },
+  { src: "/images/restaurante/buffet-principal.webp?v=2734", alt: "Buffet completo do restaurante Patropi", position: "center" },
   { src: "/images/hotel/quarto-standard.webp", alt: "Quarto do Hotel Patropi", position: "center 56%" },
 ] as const;
 

@@ -13,7 +13,7 @@ export const galleryFilters = ["Todos", "Restaurante", "Café da manhã colonial
 
 export const galleryItems: readonly GalleryItem[] = [
   // Seleção da página inicial: um retrato de cada experiência principal.
-  { category: "Restaurante", label: "Buffet geral do restaurante Patropi", src: "/images/restaurante/buffet-principal.webp", position: "center", layout: "featured" },
+  { category: "Restaurante", label: "Buffet geral do restaurante Patropi", src: "/images/restaurante/buffet-principal.webp?v=2734", position: "center", layout: "featured" },
   { category: "Café da manhã colonial", label: "Bolos e pães do café da manhã colonial", src: "/images/hotel/cafe-da-manha-bolos.webp", position: "center" },
   { category: "Churrasco", label: "Carne assada sendo servida na churrasqueira do Patropi", src: "/images/restaurante/churrasco-principal.webp", position: "center", layout: "tall" },
   { category: "Hotel", label: "Fachada do Hotel e Churrascaria Patropi", src: "/images/fachada-patropi.webp", position: "center", layout: "wide" },
